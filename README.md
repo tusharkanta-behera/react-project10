@@ -1,10 +1,84 @@
-# Getting Started with Create React App
+# Product Inventory Display - React.js
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React.js application that displays product inventory with real-time stock status indicators. This project demonstrates the use of React hooks (useState) and Bootstrap styling to create an elegant product showcase.
 
-## Available Scripts
+## 📸 Project Screenshot
 
-In the project directory, you can run:
+![Product Inventory Display](Screenshot.png)
+
+## 🚀 Features
+
+- **Product Display Cards**: Clean and responsive product card layout
+- **Dynamic Stock Status**: Color-coded badges indicating stock availability
+  - 🟢 **Green (In Stock)**: Quantity > 5
+  - 🟡 **Yellow (Low Stock)**: Quantity 1-5
+  - 🔴 **Red (Out of Stock)**: Quantity = 0
+- **Product Details**: Shows product image, name, and price
+- **Responsive Design**: Built with Bootstrap 5 for mobile-friendly display
+- **React State Management**: Uses React hooks for data management
+
+## 🛠️ Technologies Used
+
+- **React.js** (v19.2.4)
+- **Bootstrap** (v5.3.8)
+- **JavaScript (ES6+)**
+- **CSS3**
+- **HTML5**
+
+## 📦 Project Structure
+
+```
+project10/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── Components/
+│   │   ├── Navbar.js
+│   │   ├── Product.js
+│   │   └── Footer.js
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+├── package.json
+└── README.md
+```
+
+## 💻 Installation & Setup
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Steps to Run
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <repository-url>
+   cd project10
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+
+   ```bash
+   npm start
+   ```
+
+4. **Open your browser**
+
+   Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
+
+## 📋 Available Scripts
 
 ### `npm start`
 
@@ -16,8 +90,7 @@ You may also see any lint errors in the console.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in the interactive watch mode.
 
 ### `npm run build`
 
@@ -27,19 +100,29 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🎯 Product Data Structure
 
-### `npm run eject`
+The application uses the following data structure for products:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```javascript
+{
+  sno: 1,
+  image: "image-url",
+  name: "Product Name",
+  price: 120000,
+  qnt: 5
+}
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 👨‍💻 Author
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**Tusharkanta Behera**
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📄 License
 
-## Learn More
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+## 📚 Learn More
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
